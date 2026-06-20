@@ -1,10 +1,5 @@
-from fastapi import FastAPI
-from sqlalchemy.orm import Session
-from database import SessionLocal
-from models import User, Product, Shop, Order
-from database import engine
-
-from models import Base
+from app.database import SessionLocal, engine
+from app.models import User, Product, Shop, Order, Base
 
 
 from fastapi.middleware.cors import CORSMiddleware
